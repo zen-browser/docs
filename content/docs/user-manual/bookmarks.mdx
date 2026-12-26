@@ -2,14 +2,13 @@
 title: Bookmarks
 description: Managing bookmarks in Zen
 ---
-import { Tab, Tabs } from 'fumadocs-ui/components/tabs';
 import KeyboardShortcut from '@/components/KeyboardShortcut';
 
 Zen, as a fork of Firefox, inherits its webpage bookmarking system primarily from Firefox itself, with some additional Zen enhancements. Zen offers two vertical tab layouts: **Single toolbar layout**, which integrates a compact address bar into the vertical tabs toolbar, and **Multiple toolbars layout**, featuring a traditional, full-size address bar in a separate horizontal toolbar. This guide covers the basics of creating and managing bookmarks, tailored to your chosen Zen layout.
 
 ## How Do I Bookmark a Page
 
-To bookmark a page, find and click on the bookmark icon in the address bar. A pop up dialog will allow you to name and move your bookmark.
+To bookmark a page, click the settings icon in the address bar to open the site panel, then click the bookmark icon at the top of it. This works the same way in every toolbar layout. A pop up dialog will allow you to name and move your bookmark.
 
 
 <Callout type="info" title="Tips:">
@@ -17,16 +16,7 @@ To bookmark a page, find and click on the bookmark icon in the address bar. A po
 </Callout>
 
 {/* TODO: insert video of popup dialog */}
-<Tabs groupId="toolbar" items={['Single Toolbar', 'Multiple Toolbars']} persist>
-  <Tab value="Single Toolbar">
-    In **Single toolbar layout**, you must first expand your compact address bar by clicking on it then find the icon there.
-    ![Bookmark Popup](/assets/user-manual/bookmarks/bookmark-popup-single-toolbar.png)
-  </Tab>
-  <Tab value="Multiple Toolbars">
-    In **Multiple toolbars layout**, you will find the bookmark icon exposed on the right of your address bar.
-    ![Bookmark Popup](/assets/user-manual/bookmarks/bookmark-popup-multiple-toolbars.png)
-  </Tab>
-</Tabs>
+![Site panel opened from the address bar, with the bookmark icon at the top left](/assets/user-manual/extensions/extensions-button.png)
 
 
 <Callout type="info" title="Tips:">
