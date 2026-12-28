@@ -5,20 +5,18 @@ description: Enhance your Zen experience with customizable keybinds
 
 import KeyboardShortcut from '@/components/KeyboardShortcut';
 
-Zen Browser supported lots of keyboard shortcuts to help you do common tasks quicker. Access `"Settings" > "Keyboard Shortcuts"` and edit the available shortcuts to suit your workflow even more!
+Zen Browser supported lots of keyboard shortcuts to help you do common tasks quicker. Access `"Settings" > "Shortcuts"` and edit the available shortcuts to suit your workflow even more!
 
 ### Change or rebind keyboard shortcuts in Zen
 
-<div align="center">
-  <video width="100%" loop autoPlay>
-    <source src="/assets/user-manual/shortcuts/edit-shortcut.mp4" />
-    Your browser does not support the video tag.
-  </video>
-</div>
+![Shortcuts page in Zen settings. The Toggle Pin Tab shortcut is selected and its field shows "Press keys…" while it waits for a new shortcut](/assets/user-manual/shortcuts/edit-shortcut.png)
 
-- In Keyboard Shortcuts setting page, to change or rebind shortcut of a feature, click the text field beside it, press your shortcuts, and press Esc to save your new shortcut.
-  - The text field will show a dark green outline quickly when the new shortcut is succesfully assigned and saved.
-  - The text field will show a red outline if the new shortcut you assign is already taken as default shortcut for other feature in Zen. Below the field, a *Conflict with another shortcut* warning will be shown. If you encounter this, you can try assign another shortcut, or press Backspace to clear the shortcut field. You can also clear the shortcut field of a feature you don't need, before assigning it as a new shortcut for other features.
+*Zen 1.28b on Linux. On macOS, shortcuts are shown with symbols, such as ⌘D.*
+
+- In Shortcuts setting page, to change or rebind shortcut of a feature, click the field beside it and press your shortcuts. Your new shortcut is saved right away. To keep the old shortcut, press Esc instead.
+  - The feature will move to *Your Shortcuts* at the top of the list when the new shortcut is successfully assigned and saved.
+  - A *Remove another shortcut?* pop-up will be shown if the new shortcut you assign is already taken by other feature in Zen. It names that feature. Click *Use anyway* to take the shortcut from it, or *Cancel* to keep both shortcuts as they were. A few shortcuts, such as the one for Copy, can't be taken, and a *Key cannot be used* pop-up will be shown instead.
+  - To clear the shortcut of a feature you don't need, click the field beside it and press Backspace.
   - Some Zen features might not have conflict when its original shortcut got reassigned for other features, but when the shortcut is called, it will resort to do the original feature. You can check the Keyboard Settings if the shortcut you're assigning is already set for other feature, and try assign other shortcut to make it work.
 - Not all features are available in the Keyboard Shortcuts settings, especially alternative shortcuts derived from Firefox ([Check default Firefox shortcut lists](https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly)). This might result in failure when applying or accessing the feature using a custom shortcut you assigned. If a Firefox shortcut is not available in the Keyboard Shortcuts settings, you won't be able to use it as a custom shortcut yet. Kindly report it to [Zen Github Issues page](https://github.com/zen-browser/desktop/issues) first!
 
